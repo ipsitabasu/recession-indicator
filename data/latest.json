@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-03T06:28:39.805471+00:00",
-  "composite": 24.6,
+  "timestamp": "2026-12-04T14:27:23.937083+00:00",
+  "composite": 24.51,
   "tier": "Low",
   "indicators": [
     {
@@ -13,7 +13,7 @@
       "value": 0.74,
       "score": 38.0,
       "contribution": 4.5,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -23,10 +23,10 @@
       "cluster": "yield-curve",
       "weight": 0.0963,
       "auc": 0.89,
-      "value": 0.21,
-      "score": 64.5,
-      "contribution": 7.1,
-      "as_of": "2026-12-02",
+      "value": 0.22,
+      "score": 64.0,
+      "contribution": 7.04,
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -36,10 +36,10 @@
       "cluster": "labor",
       "weight": 0.1412,
       "auc": 0.99,
-      "value": 0.0,
+      "value": -0.03,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-10-01",
+      "as_of": "2026-11-01",
       "error": null
     },
     {
@@ -49,10 +49,10 @@
       "cluster": "labor",
       "weight": 0.0922,
       "auc": 0.82,
-      "value": -12.5,
+      "value": -12.217194570135748,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.51,
-      "score": 0.22,
-      "contribution": 0.03,
-      "as_of": "2026-12-01",
+      "value": 3.48,
+      "score": 0.0,
+      "contribution": 0.0,
+      "as_of": "2026-12-02",
       "error": null
     },
     {
@@ -114,10 +114,10 @@
       "cluster": "activity",
       "weight": 0.0381,
       "auc": 0.7,
-      "value": 41.8,
+      "value": 41.9,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-10-01",
+      "as_of": "2026-11-01",
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"kl3gf2fmfgpsmamgqgvshw\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"3mjzt0n37crqdifjrsjirq\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"lmxp7zkzkwocu_rt6r6v_a\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"cplemwtzldjylwb_lsfpmq\">']"
     },
     {
       "key": "google_trends_recession",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"f-ubbgb-btsfsnxhq-_qta\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"zraahdboryq15xqx8w0aqq\">']"
     }
   ]
 }
