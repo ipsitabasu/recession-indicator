@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T14:27:23.937083+00:00",
-  "composite": 24.51,
+  "timestamp": "2026-12-05T15:17:53.978361+00:00",
+  "composite": 24.81,
   "tier": "Low",
   "indicators": [
     {
@@ -10,10 +10,10 @@
       "cluster": "yield-curve",
       "weight": 0.1037,
       "auc": 0.92,
-      "value": 0.74,
-      "score": 38.0,
-      "contribution": 4.5,
-      "as_of": "2026-12-03",
+      "value": 0.67,
+      "score": 41.5,
+      "contribution": 4.9,
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -25,8 +25,8 @@
       "auc": 0.89,
       "value": 0.22,
       "score": 64.0,
-      "contribution": 7.04,
-      "as_of": "2026-12-03",
+      "contribution": 7.01,
+      "as_of": "2026-12-04",
       "error": null
     },
     {
@@ -65,7 +65,7 @@
       "value": 3.48,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "auc": 0.76,
       "value": -8.53314527503526,
       "score": 45.11,
-      "contribution": 6.38,
+      "contribution": 6.35,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -103,7 +103,7 @@
       "auc": 0.72,
       "value": 1.6593883857727532,
       "score": 22.34,
-      "contribution": 1.07,
+      "contribution": 1.06,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -129,7 +129,7 @@
       "auc": 0.66,
       "value": 48.0,
       "score": 100.0,
-      "contribution": 3.82,
+      "contribution": 3.8,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -142,7 +142,7 @@
       "auc": 0.68,
       "value": 2.7495082725905284,
       "score": 5.01,
-      "contribution": 0.22,
+      "contribution": 0.21,
       "as_of": "2026-09-01",
       "error": null
     },
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"3mjzt0n37crqdifjrsjirq\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"qjyxylszsudlx3e9nls3pq\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -168,7 +168,7 @@
       "auc": 0.58,
       "value": 2.0812440384932795,
       "score": 41.7,
-      "contribution": 1.48,
+      "contribution": 1.47,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"cplemwtzldjylwb_lsfpmq\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"orjvekprp6w7n4hasx3haw\">']"
     },
     {
       "key": "google_trends_recession",
@@ -205,11 +205,11 @@
       "cluster": "sentiment",
       "weight": 0.0042,
       "auc": 0.52,
-      "value": null,
-      "score": null,
+      "value": 1.0,
+      "score": 0.0,
       "contribution": 0.0,
-      "as_of": null,
-      "error": "RwordFetchError: Failed GDELT fetch: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=recession%20sourcecountry:US%20sourcelang:english&mode=timelinevolraw&format=json&timespan=24m"
+      "as_of": "2026-12-05",
+      "error": null
     },
     {
       "key": "lipstick_proxy",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"zraahdboryq15xqx8w0aqq\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"lgslcmejt1rhq9uxueqtva\">']"
     }
   ]
 }
