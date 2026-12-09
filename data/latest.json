@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T17:48:16.094189+00:00",
-  "composite": 25.55,
+  "timestamp": "2026-12-09T20:07:55.858487+00:00",
+  "composite": 25.67,
   "tier": "Moderate",
   "indicators": [
     {
@@ -13,7 +13,7 @@
       "value": 0.64,
       "score": 43.0,
       "contribution": 5.1,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "error": null
     },
     {
@@ -23,10 +23,10 @@
       "cluster": "yield-curve",
       "weight": 0.0963,
       "auc": 0.89,
-      "value": 0.22,
-      "score": 64.0,
-      "contribution": 7.04,
-      "as_of": "2026-12-07",
+      "value": 0.18,
+      "score": 66.0,
+      "contribution": 7.26,
+      "as_of": "2026-12-08",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.63,
-      "score": 2.89,
-      "contribution": 0.45,
-      "as_of": "2026-12-07",
+      "value": 3.6,
+      "score": 2.22,
+      "contribution": 0.34,
+      "as_of": "2026-12-08",
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"eelfo1a8s1b8rolwabvlsw\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"fq3axck5_nohevdtbjzypg\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"kxrau-yeie5ggy8wtwpuza\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"_y58j-20obko06bbsph36w\">']"
     },
     {
       "key": "google_trends_recession",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"yujjbtkp5is6a0spgizi4g\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"lhpnt7xbdodwzqic9l7qcg\">']"
     }
   ]
 }
