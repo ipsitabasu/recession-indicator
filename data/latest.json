@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T20:07:55.858487+00:00",
-  "composite": 25.67,
+  "timestamp": "2026-12-10T22:05:27.519668+00:00",
+  "composite": 26.6,
   "tier": "Moderate",
   "indicators": [
     {
@@ -10,10 +10,10 @@
       "cluster": "yield-curve",
       "weight": 0.1037,
       "auc": 0.92,
-      "value": 0.64,
-      "score": 43.0,
-      "contribution": 5.1,
-      "as_of": "2026-12-08",
+      "value": 0.54,
+      "score": 48.0,
+      "contribution": 5.69,
+      "as_of": "2026-12-09",
       "error": null
     },
     {
@@ -23,10 +23,10 @@
       "cluster": "yield-curve",
       "weight": 0.0963,
       "auc": 0.89,
-      "value": 0.18,
-      "score": 66.0,
-      "contribution": 7.26,
-      "as_of": "2026-12-08",
+      "value": 0.15,
+      "score": 67.5,
+      "contribution": 7.43,
+      "as_of": "2026-12-10",
       "error": null
     },
     {
@@ -49,10 +49,10 @@
       "cluster": "labor",
       "weight": 0.0922,
       "auc": 0.82,
-      "value": -12.217194570135748,
+      "value": -13.916947250280586,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-11-29",
+      "as_of": "2026-12-06",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.6,
-      "score": 2.22,
-      "contribution": 0.34,
-      "as_of": "2026-12-08",
+      "value": 3.65,
+      "score": 3.33,
+      "contribution": 0.52,
+      "as_of": "2026-12-09",
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"fq3axck5_nohevdtbjzypg\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"g9nwfmtnxsr4ut2q0f9gxa\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"_y58j-20obko06bbsph36w\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"26byred2hva8ff2zmzz5vq\">']"
     },
     {
       "key": "google_trends_recession",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"lhpnt7xbdodwzqic9l7qcg\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"usml_wkse6pdaq9x_cvwkw\">']"
     }
   ]
 }
