@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T01:59:24.580791+00:00",
-  "composite": 27.71,
+  "timestamp": "2026-12-16T16:48:23.731925+00:00",
+  "composite": 27.92,
   "tier": "Moderate",
   "indicators": [
     {
@@ -12,7 +12,7 @@
       "auc": 0.92,
       "value": 0.45,
       "score": 52.5,
-      "contribution": 6.22,
+      "contribution": 6.19,
       "as_of": "2026-12-15",
       "error": null
     },
@@ -25,7 +25,7 @@
       "auc": 0.89,
       "value": 0.17,
       "score": 66.5,
-      "contribution": 7.32,
+      "contribution": 7.28,
       "as_of": "2026-12-15",
       "error": null
     },
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.85,
-      "score": 7.78,
-      "contribution": 1.21,
-      "as_of": "2026-12-14",
+      "value": 3.91,
+      "score": 9.11,
+      "contribution": 1.41,
+      "as_of": "2026-12-15",
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "auc": 0.76,
       "value": -8.53314527503526,
       "score": 45.11,
-      "contribution": 6.38,
+      "contribution": 6.35,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -101,10 +101,10 @@
       "cluster": "activity",
       "weight": 0.0419,
       "auc": 0.72,
-      "value": 1.6593883857727532,
-      "score": 22.34,
-      "contribution": 1.07,
-      "as_of": "2026-10-01",
+      "value": 1.8409794396915036,
+      "score": 19.32,
+      "contribution": 0.92,
+      "as_of": "2026-11-01",
       "error": null
     },
     {
@@ -129,7 +129,7 @@
       "auc": 0.66,
       "value": 48.0,
       "score": 100.0,
-      "contribution": 3.82,
+      "contribution": 3.8,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -140,10 +140,10 @@
       "cluster": "sentiment",
       "weight": 0.0376,
       "auc": 0.68,
-      "value": 2.7495082725905284,
-      "score": 5.01,
-      "contribution": 0.22,
-      "as_of": "2026-09-01",
+      "value": 2.424916163493873,
+      "score": 11.5,
+      "contribution": 0.49,
+      "as_of": "2026-11-01",
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"ny-65ogtodlbf5gz5lgy9w\">']"
+      "error": "StooqFetchError: Failed to fetch ^spx: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb524045990>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     },
     {
       "key": "real_m2_yoy",
@@ -168,7 +168,7 @@
       "auc": 0.58,
       "value": 2.0812440384932795,
       "score": 41.7,
-      "contribution": 1.48,
+      "contribution": 1.47,
       "as_of": "2026-10-01",
       "error": null
     },
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"qtnrzhunxeocv1j5eshmya\">']"
+      "error": "StooqFetchError: Failed to fetch hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=hg.f&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb524178650>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     },
     {
       "key": "google_trends_recession",
@@ -205,11 +205,11 @@
       "cluster": "sentiment",
       "weight": 0.0042,
       "auc": 0.52,
-      "value": null,
-      "score": null,
+      "value": 0.0,
+      "score": 0.0,
       "contribution": 0.0,
-      "as_of": null,
-      "error": "RwordFetchError: Failed GDELT fetch: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=recession%20sourcecountry:US%20sourcelang:english&mode=timelinevolraw&format=json&timespan=24m"
+      "as_of": "2026-12-16",
+      "error": null
     },
     {
       "key": "lipstick_proxy",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"md_lajlobfuacevn6d-oyq\">']"
+      "error": "StooqFetchError: Failed to fetch el.us: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=el.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb524028850>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     }
   ]
 }
