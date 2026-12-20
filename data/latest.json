@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-19T11:37:10.132932+00:00",
-  "composite": 63.72,
-  "tier": "Elevated",
+  "timestamp": "2026-12-20T11:45:06.965669+00:00",
+  "composite": 29.79,
+  "tier": "Moderate",
   "indicators": [
     {
       "key": "yield_curve_10y3m",
@@ -25,7 +25,7 @@
       "auc": 0.89,
       "value": 0.17,
       "score": 66.5,
-      "contribution": 63.72,
+      "contribution": 27.11,
       "as_of": "2026-12-18",
       "error": null
     },
@@ -62,11 +62,11 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": null,
-      "score": null,
-      "contribution": 0.0,
-      "as_of": null,
-      "error": "FredFetchError: Failed to fetch BAMLH0A0HYM2: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+      "value": 3.71,
+      "score": 4.67,
+      "contribution": 2.68,
+      "as_of": "2026-12-17",
+      "error": null
     },
     {
       "key": "ism_pmi",
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"0biyjsgs2yx4hvvz5noqeq\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"dcsudeetbtr1e_jqqt7rjg\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -170,7 +170,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "FredFetchError: Failed to fetch M2SL: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL"
+      "error": "FredFetchError: Failed to fetch CPIAUCSL: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
     },
     {
       "key": "copper_gold_ratio_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"rsxsiu3ag4ic_aqqjc61mq\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"5ubvk4zhhe7w1bv1qjfmja\">']"
     },
     {
       "key": "google_trends_recession",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"zwws5osnwixiiocxhf_kbw\">']"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"lpdp_prbl38xpgvmypwsba\">']"
     }
   ]
 }
