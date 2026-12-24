@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T13:15:51.158827+00:00",
-  "composite": 29.45,
+  "timestamp": "2026-12-24T13:25:29.170140+00:00",
+  "composite": 28.72,
   "tier": "Moderate",
   "indicators": [
     {
@@ -13,7 +13,7 @@
       "value": 0.57,
       "score": 46.5,
       "contribution": 5.51,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "error": null
     },
     {
@@ -26,7 +26,7 @@
       "value": 0.17,
       "score": 66.5,
       "contribution": 7.32,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.57,
-      "score": 1.56,
-      "contribution": 0.24,
-      "as_of": "2026-12-21",
+      "value": 3.58,
+      "score": 1.78,
+      "contribution": 0.28,
+      "as_of": "2026-12-22",
       "error": null
     },
     {
@@ -88,9 +88,9 @@
       "cluster": "housing",
       "weight": 0.1238,
       "auc": 0.76,
-      "value": -15.770862800565766,
-      "score": 69.24,
-      "contribution": 9.8,
+      "value": -14.144271570014144,
+      "score": 63.81,
+      "contribution": 9.03,
       "as_of": "2026-11-01",
       "error": null
     },
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Failed to fetch ^spx: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fe033990990>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
+      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"vqjrjqud34z7e3xgbdso2w\">']"
     },
     {
       "key": "real_m2_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Failed to fetch hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=hg.f&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fe033841490>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
+      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"hficma1wzh1xy_iwqdh7ua\">']"
     },
     {
       "key": "google_trends_recession",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Failed to fetch el.us: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=el.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fe033990490>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
+      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"z76pz-mq3pszkcjqyxicda\">']"
     }
   ]
 }
