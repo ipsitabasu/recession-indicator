@@ -4256,3 +4256,21 @@ timestamp,indicator,value,score,weight,as_of,error
 2026-12-25T13:13:38.739744+00:00,rword_index,,,0.0042,,RwordFetchError: Failed GDELT fetch: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=recession%20sourcecountry:US%20sourcelang:english&mode=timelinevolraw&format=json&timespan=24m
 2026-12-25T13:13:38.739744+00:00,lipstick_proxy,,,0.0,,"StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=""utf-8""><meta name=""robots"" content=""noindex', 'nofollow""></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=""utx4wu1mquyvjeuw3-sf3a"">']"
 2026-12-25T13:13:38.739744+00:00,_composite,28.448687709174745,28.448687709174745,1.0,2026-12-25,
+2026-12-26T12:35:29.076217+00:00,yield_curve_10y3m,0.58,46.0,0.1037,2026-12-24,
+2026-12-26T12:35:29.076217+00:00,yield_curve_10y2y,0.19,65.5,0.0963,2026-12-24,
+2026-12-26T12:35:29.076217+00:00,sahm_rule,-0.03,0.0,0.1412,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,initial_claims_yoy,-17.078651685393254,0.0,0.0922,2026-12-20,
+2026-12-26T12:35:29.076217+00:00,hy_credit_spread,3.55,1.1111111111111072,0.1357,2026-12-23,
+2026-12-26T12:35:29.076217+00:00,ism_pmi,,,0.0533,,PmiFetchError: Failed to fetch ISM PMI: PMI mirror returned no data
+2026-12-26T12:35:29.076217+00:00,building_permits_yoy,-14.144271570014144,63.81423856671381,0.1238,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,industrial_production_yoy,1.8409794396915036,19.317009338474943,0.0419,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,weekly_hours_mfg,41.9,0.0,0.0381,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,umich_sentiment,51.5,100.0,0.0334,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,real_retail_sales_yoy,2.424916163493873,11.501676730122536,0.0376,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,sp500_drawdown,,,0.0403,,"StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=""utf-8""><meta name=""robots"" content=""noindex', 'nofollow""></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=""wzdewlihiphv572hnics5g"">']"
+2026-12-26T12:35:29.076217+00:00,real_m2_yoy,2.3375598720653867,38.034858970494476,0.031,2026-11-01,
+2026-12-26T12:35:29.076217+00:00,copper_gold_ratio_yoy,,,0.0168,,"StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=""utf-8""><meta name=""robots"" content=""noindex', 'nofollow""></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=""ivdz2vo0agszk3lf-k3kng"">']"
+2026-12-26T12:35:29.076217+00:00,google_trends_recession,,,0.0105,,TrendsFetchError: Failed Google Trends fetch: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-26T12:35:29.076217+00:00,rword_index,1.0,0.0,0.0042,2026-12-26,
+2026-12-26T12:35:29.076217+00:00,lipstick_proxy,,,0.0,,"StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=""utf-8""><meta name=""robots"" content=""noindex', 'nofollow""></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=""10jnehkhw_towk8z61-owa"">']"
+2026-12-26T12:35:29.076217+00:00,_composite,28.312770875619364,28.312770875619364,1.0,2026-12-26,
