@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T13:47:42.762095+00:00",
-  "composite": 28.06,
+  "timestamp": "2026-12-31T14:00:04.740145+00:00",
+  "composite": 27.97,
   "tier": "Moderate",
   "indicators": [
     {
@@ -13,7 +13,7 @@
       "value": 0.6,
       "score": 45.0,
       "contribution": 5.33,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "error": null
     },
     {
@@ -23,10 +23,10 @@
       "cluster": "yield-curve",
       "weight": 0.0963,
       "auc": 0.89,
-      "value": 0.22,
-      "score": 64.0,
-      "contribution": 7.04,
-      "as_of": "2026-12-29",
+      "value": 0.23,
+      "score": 63.5,
+      "contribution": 6.99,
+      "as_of": "2026-12-30",
       "error": null
     },
     {
@@ -49,10 +49,10 @@
       "cluster": "labor",
       "weight": 0.0922,
       "auc": 0.82,
-      "value": -17.078651685393254,
+      "value": -15.051311288483472,
       "score": 0.0,
       "contribution": 0.0,
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-27",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "cluster": "credit",
       "weight": 0.1357,
       "auc": 0.85,
-      "value": 3.52,
-      "score": 0.44,
-      "contribution": 0.07,
-      "as_of": "2026-12-28",
+      "value": 3.51,
+      "score": 0.22,
+      "contribution": 0.03,
+      "as_of": "2026-12-29",
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for ^spx: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"jfdfgw0qhpmj8ipbheqcmw\">']"
+      "error": "StooqFetchError: Failed to fetch ^spx: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f031445bbd0>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     },
     {
       "key": "real_m2_yoy",
@@ -183,7 +183,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for hg.f: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"bblqxj8zueqqa-dajo1prg\">']"
+      "error": "StooqFetchError: Failed to fetch hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=hg.f&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0314324450>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     },
     {
       "key": "google_trends_recession",
@@ -209,7 +209,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "RwordFetchError: Failed GDELT fetch: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=recession%20sourcecountry:US%20sourcelang:english&mode=timelinevolraw&format=json&timespan=24m"
+      "error": "RwordFetchError: Failed GDELT fetch: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=30.0)"
     },
     {
       "key": "lipstick_proxy",
@@ -222,7 +222,7 @@
       "score": null,
       "contribution": 0.0,
       "as_of": null,
-      "error": "StooqFetchError: Unexpected Stooq schema for el.us: ['<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex', 'nofollow\"></head><body><noscript>this site requires javascript to verify your browser. please enable javascript and reload.</noscript><script nonce=\"bhni5wfpea95wjz-zzdgqg\">']"
+      "error": "StooqFetchError: Failed to fetch el.us: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=el.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0314343a50>, 'Connection to stooq.com timed out. (connect timeout=30.0)'))"
     }
   ]
 }
